@@ -5,7 +5,7 @@
  💬 Backend · LLM · Agent
  
  🛠 Golang，Python
-
+Oceanbase PowerContext Committer
  Contributing to the revision of [ai-agent-book](https://github.com/bojieli/ai-agent-book)
  
 ## Current Contributions
