@@ -1,6 +1,4 @@
 ## Hi，I'm Lioky.
-
- 💡 Major in Computer Technology
  
  💬 Backend · LLM · Agent
  
